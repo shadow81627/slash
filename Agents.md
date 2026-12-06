@@ -1,5 +1,12 @@
 # Agent Instructions
 
+## Factory Governance
+
+- **Onboarding Status**: Registered in factory and cloned to `~/Projects/slash`.
+- **Coding Standards**: Follow `CODING_STANDARDS.md` at the root.
+- **Issue Tracker**: All work must be tracked via GitHub issues in this repository.
+- **Pull Requests**: All changes must be submitted via a Pull Request following Conventional Commits.
+
 ## Database
 
 - **Database Dialect**: The database dialect is set in the `nuxt.config.ts` file, within the `hub.db` option or `hub.db.dialect` property.
